@@ -23,3 +23,4 @@ Strengths and Weaknesses: Strengths: My creative mind is a powerhouse, capable o
 Weaknesses: Sometimes, the well of inspiration runs dry, but I actively seek new ideas and techniques, never letting setbacks stifle my creativity.
 
 
+![F00](https://github.com/user-attachments/assets/f91f4ce2-2594-4b2d-bc33-55f7ea173fe0)
