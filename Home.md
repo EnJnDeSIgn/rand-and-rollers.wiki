@@ -25,4 +25,5 @@ Weaknesses: Sometimes, the well of inspiration runs dry, but I actively seek new
 
 ![OIG2](https://github.com/user-attachments/assets/1bcc5809-5815-4add-b73a-3db4979f9613)
 
+![f01](https://github.com/user-attachments/assets/a84483c7-ea13-4bee-9868-6cce27919026)
 
