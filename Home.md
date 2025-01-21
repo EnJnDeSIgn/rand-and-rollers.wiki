@@ -26,6 +26,9 @@ Weaknesses: Sometimes, the well of inspiration runs dry, but I actively seek new
 ![OIG2](https://github.com/user-attachments/assets/1bcc5809-5815-4add-b73a-3db4979f9613)
 ∫ The Devil » The Fool = The Magician
 ![FgoodBW](https://github.com/user-attachments/assets/f8cc53d3-5b43-4b44-8c37-0f56cbcc11ae)
+It's called a tri sacrifice Mike!!!!
+![chess00](https://github.com/user-attachments/assets/d706919d-ed21-4c0c-af1f-298a095dad13)
+
 
 
 
