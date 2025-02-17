@@ -25,7 +25,8 @@ Weaknesses: Sometimes, the well of inspiration runs dry, but I actively seek new
 
 ![OIG2](https://github.com/user-attachments/assets/1bcc5809-5815-4add-b73a-3db4979f9613)
 This is my likeness (photo of me) and can't be used with out my consent like any photo of you or me....      
-∫ The Devil » The Fool = The Magician      
+
+   ∫ The Devil » The Fool = The Magician      
 
 ![FgoodBW](https://github.com/user-attachments/assets/f8cc53d3-5b43-4b44-8c37-0f56cbcc11ae)    
 
