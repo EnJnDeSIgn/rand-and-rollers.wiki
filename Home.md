@@ -8,6 +8,8 @@ This the Base Photo of all 4 fractals'
 Randomness Fit For The God's   
 
 
+∫ The Devil » The Fool = The Magician   
+
 Growing up with amnesia, my childhood was a challenging maze. It was easy for others to take advantage of me, but I didn't let that define me. On my Fool's journey, I encountered someone I was helping who led me to a man with a coin. This coin, which my drum kit teacher had suggested I use to improve hand coordination, became a symbol of my transformation. Although initially hidden from others, I mastered it to the point of making it disappear—a testament to my relentless dedication. Embracing my journey, I transformed from the "Fool" to the "Magician," honing my ambidextrous skills with the Zanzung coin and mastering Zanzung Chi Kong.
 
  
