@@ -4,7 +4,7 @@ This the Base Photo of all 4 fractals'
 
 
 
-![459f19dc-ae3e-02d9-2038061](https://github.com/user-attachments/assets/76928196-4fe2-4a43-bd04-f90b7cf621cc)
+![459f19dc-ae3e-02d9-2038061](https://github.com/user-attachments/assets/76928196-4fe2-4a43-bd04-f90b7cf621cc)   
 Randomness Fit For The God's   
 
 
