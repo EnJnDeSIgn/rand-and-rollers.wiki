@@ -1,8 +1,11 @@
 Welcome to the rand-and-rollers wiki!
 ![IMG_Gothic_20200816_161001_processed](https://github.com/user-attachments/assets/de1c5a18-13bd-4644-a44e-ccf6fd16d9c7)   
-This the Base Photo of all 4 fractals'
-randomness fit for the god's
+This the Base Photo of all 4 fractals'   
+
+
+
 ![459f19dc-ae3e-02d9-2038061](https://github.com/user-attachments/assets/76928196-4fe2-4a43-bd04-f90b7cf621cc)
+Randomness Fit For The God's   
 
 
 Growing up with amnesia, my childhood was a challenging maze. It was easy for others to take advantage of me, but I didn't let that define me. On my Fool's journey, I encountered someone I was helping who led me to a man with a coin. This coin, which my drum kit teacher had suggested I use to improve hand coordination, became a symbol of my transformation. Although initially hidden from others, I mastered it to the point of making it disappear—a testament to my relentless dedication. Embracing my journey, I transformed from the "Fool" to the "Magician," honing my ambidextrous skills with the Zanzung coin and mastering Zanzung Chi Kong.
