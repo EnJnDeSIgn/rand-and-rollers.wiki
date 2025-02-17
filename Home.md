@@ -29,6 +29,6 @@ Weaknesses: Sometimes, the well of inspiration runs dry, but I actively seek new
 It's called a tri sacrifice Mike!!!!
 ![chess00](https://github.com/user-attachments/assets/d706919d-ed21-4c0c-af1f-298a095dad13)
 
-
+In Canada they pretend there victim is mentally ill just incase they run so they can drag them back too there child abusers
 
 
