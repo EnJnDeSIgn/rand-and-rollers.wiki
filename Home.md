@@ -3,7 +3,7 @@ Welcome to the rand-and-rollers wiki!
 This the Base Photo of all 4 fractals' ▲△⇧⇕                                                                                                                                     
 
 
-
+With the way binary numbers subtract and the differnce if you do it our way of just putting the larger number on top, will not work with binary.... I am wondering if our subtraction, simple as it seams' may need, more? But "more" is just a word and empty...    
 ![459f19dc-ae3e-02d9-2038061](https://github.com/user-attachments/assets/76928196-4fe2-4a43-bd04-f90b7cf621cc)   
 Randomness Fit For The God's   
 
