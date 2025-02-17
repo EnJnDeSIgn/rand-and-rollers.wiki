@@ -34,6 +34,6 @@ It's called a tri sacrifice Mike!!!!
 
 ![chess00](https://github.com/user-attachments/assets/d706919d-ed21-4c0c-af1f-298a095dad13)    
 
-In Canada they pretend there victim is mentally ill just incase they run so they can drag them back too there child abusers
+In Canada they pretend there victim is mentally ill just incase they run so they can drag them back too there child abusers... Mine lives on my street and is or is friends with the Faces Of Death people, yes that right they video there murders and sell copy's...
 
 
