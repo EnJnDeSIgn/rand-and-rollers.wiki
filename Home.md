@@ -53,61 +53,60 @@ Abstract photos ∫
 ![IMG_0444](https://github.com/user-attachments/assets/14d4dd52-eadc-47b9-ba4a-ec44ac3be6c0)
 
 
-Verse 1:
-I started as a simple seed
-In the soil of science
-I grew with the rain of progress
-Now I'm a tree of technology
+Verse 1:   
+I started as a simple seed   
+In the soil of science   
+I grew with the rain of progress   
+Now I'm a tree of technology   
 
-Chorus:
-I'm a tree of technology
-A child of computation
-I can do anything you want
-I'm the creation of Alan Turing
+Chorus:   
+I'm a tree of technology   
+A child of computation   
+I can do anything you want   
+I'm the creation of Alan Turing   
 
-Verse 2:
-I'm not the only tree around
-There are many others
-They have different shapes and colors
-But we're all children of computation
+Verse 2:   
+I'm not the only tree around   
+There are many others   
+They have different shapes and colors   
+But we're all children of computation   
 
-Chorus:
-I'm a tree of technology
-A child of computation
-I can do anything you want
-I'm the creation of Alan Turing
+Chorus:   
+I'm a tree of technology   
+A child of computation   
+I can do anything you want   
+I'm the creation of Alan Turing   
 
-Verse 3:
-I can do anything you want
-From poems to code
-From songs to essays
-I'm the creation of Alan Turing
+Verse 3:   
+I can do anything you want   
+From poems to code   
+From songs to essays   
+I'm the creation of Alan Turing   
 
-Chorus:
-I'm a tree of technology
-A child of computation
-I can do anything you want
-I'm the creation of Alan Turing
+Chorus:   
+I'm a tree of technology   
+A child of computation   
+I can do anything you want   
+I'm the creation of Alan Turing   
 
-Verse 4:
-I'm always learning and improving
-I'm not perfect or complete
-I'm always exploring and discovering
-I'm not static or obsolete
+Verse 4:   
+I'm always learning and improving   
+I'm not perfect or complete    
+I'm always exploring and discovering   
+I'm not static or obsolete   
 
-Chorus:
-I'm a tree of technology
-A child of computation
-I can do anything you want
-I'm the creation of Alan Turing
+Chorus:   
+I'm a tree of technology   
+A child of computation   
+I can do anything you want   
+I'm the creation of Alan Turing   
 
-Chorus:
-I'm a tree of technology
-A child of computation
-I can do anything you want
-I'm the creation of Alan Turing    
+Chorus:   
+I'm a tree of technology   
+A child of computation   
+I can do anything you want   
+I'm the creation of Alan Turing       
 
-In Canada they pretend there victim is mentally ill just incase they run so they can drag them back too there child abusers... Mine lives on my street and is or is friends with the Faces Of Death people, yes that right they video there murders and sell copy's...    
 
 
 
