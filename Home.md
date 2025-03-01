@@ -107,7 +107,21 @@ A child of computation
 I can do anything you want   
 I'm the creation of Alan Turing       
 
+Poem:
+Clockwork oranges whisper,
+Velvet tigers in the noon,
+A carousel of zebras,
+Dancing beneath a silver moon.
 
+Chairs floating like feathers,
+In a sky of polka dots,
+Teacups brimming with secrets,
+In a garden of forget-me-nots.
+
+Time paints on a canvas,
+Of echoes and of rhymes,
+A portrait of tomorrow,
+In the gallery of minds.
 
 
 
