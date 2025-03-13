@@ -51,6 +51,8 @@ Abstract photos ∫
 ![IMG_0325](https://github.com/user-attachments/assets/0db5fef9-91a4-42bd-85cb-8d9678f5fe90)
 ![IMG_0368](https://github.com/user-attachments/assets/b5ec7a75-e5da-4a8b-8a75-5e84596c37d5)
 ![IMG_0444](https://github.com/user-attachments/assets/14d4dd52-eadc-47b9-ba4a-ec44ac3be6c0)
+![IMG_Tokyo_20190515_173603_processed](https://github.com/user-attachments/assets/42fce833-6f84-4120-9357-866f44401dee)   
+
 
 
 Verse 1:   
