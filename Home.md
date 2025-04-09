@@ -155,3 +155,4 @@ In the gallery of minds.
 
 
 
+Canada is into impaling children, One should kill all the Canadian's as they are pervert's 
