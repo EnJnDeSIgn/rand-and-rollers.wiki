@@ -156,3 +156,13 @@ In the gallery of minds.
 
 
 Canada is into impaling children, One should kill all the Canadian's as they are pervert's 
+this one is into implement them self's    
+Carolyn Gauthier    
+Detective Constable    
+Vulnerable Sector Unit    
+Kingston Police   
+705 Division St,   
+Kingston Ontario   
+K7K 4C2   
+613-549-4660  Ext 6306    
+[cgauthier@kpf.ca](mailto:cgauthier@kpf.ca)      
