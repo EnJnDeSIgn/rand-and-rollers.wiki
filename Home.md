@@ -165,4 +165,5 @@ Kingston Police
 Kingston Ontario   
 K7K 4C2   
 613-549-4660  Ext 6306    
+The government of Canada is openly covering up the murder of a naval officer  
 [cgauthier@kpf.ca](mailto:cgauthier@kpf.ca)      
