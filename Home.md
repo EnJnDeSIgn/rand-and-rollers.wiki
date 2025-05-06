@@ -168,4 +168,6 @@ K7K 4C2
 The government of Canada is openly covering up the murder of a naval officer  
 [cgauthier@kpf.ca](mailto:cgauthier@kpf.ca)      
 
-you perverts are going to have to kill me
+you perverts are going to have to kill me     
+    
+Go ahead and protect Billy K. and his criminal empire he spawned abusing children....
