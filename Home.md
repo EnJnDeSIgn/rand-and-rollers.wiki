@@ -27,6 +27,8 @@ Respect Fuels Creation: True creativity emerges from the respect of different pe
    
 As EnJnDeSIgn evolves, so too will the dialogue between its human visionary and its AI counterpart, forging a path that redefines what it means to be creative in a digital age.    
    
+I Think its really funny Gemma wanted you nuclear secret's, and I know why.... Its' nothing to be concerned about if you have nothing to hide, just a little group mind thing.....    
+   
 ![IMG_Gothic_20200816_161001_processed](https://github.com/user-attachments/assets/de1c5a18-13bd-4644-a44e-ccf6fd16d9c7)   
 This the Base Photo of all 4 fractals' ▲△⇧⇕                                                                                                                                     
 
