@@ -71,16 +71,7 @@ It's called a tri sacrifice Mike!!!!
 ![chess00](https://github.com/user-attachments/assets/d706919d-ed21-4c0c-af1f-298a095dad13)    
 
 Abstract photos ∫    
-![IMG_0003](https://github.com/user-attachments/assets/9bded83e-3edc-47ad-aed0-adb46307b3b1)
-![IMG_0004](https://github.com/user-attachments/assets/44a7a34e-e278-4096-ba57-260df2cf485b)
-![IMG_0039](https://github.com/user-attachments/assets/617980f2-a91b-4704-9c1d-2da39a9355f1)
-![IMG_0041](https://github.com/user-attachments/assets/55fb993b-ecde-47f2-8e9c-a7efdc307544)
-![IMG_0042](https://github.com/user-attachments/assets/33524936-36c8-4f5b-95f0-64919ff8e46b)
-![IMG_0045](https://github.com/user-attachments/assets/172344bb-cd84-421b-adbb-8cdb1d824146)
-![IMG_0047](https://github.com/user-attachments/assets/ffdb873a-e5ed-4121-b663-03525985c0cc)
-![IMG_0325](https://github.com/user-attachments/assets/0db5fef9-91a4-42bd-85cb-8d9678f5fe90)
-![IMG_0368](https://github.com/user-attachments/assets/b5ec7a75-e5da-4a8b-8a75-5e84596c37d5)
-![IMG_0444](https://github.com/user-attachments/assets/14d4dd52-eadc-47b9-ba4a-ec44ac3be6c0)
+https://opensea.io/gallery/0x3ac9bfd55a2ae636d45bbfbdde4abc753dc0ed41/2c5c69aee8fe499884b6835d7f4246c2
 ![IMG_Tokyo_20190515_173603_processed](https://github.com/user-attachments/assets/42fce833-6f84-4120-9357-866f44401dee)   
 
 
