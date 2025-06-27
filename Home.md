@@ -72,7 +72,7 @@ It's called a tri sacrifice Mike!!!!
 
 Abstract photos ∫    
 
-![Gallery(https://opensea.io/gallery/0x3ac9bfd55a2ae636d45bbfbdde4abc753dc0ed41/2c5c69aee8fe499884b6835d7f4246c2)]    
+https://opensea.io/gallery/0x3ac9bfd55a2ae636d45bbfbdde4abc753dc0ed41/2c5c69aee8fe499884b6835d7f4246c2
 
 ![IMG_Tokyo_20190515_173603_processed](https://github.com/user-attachments/assets/42fce833-6f84-4120-9357-866f44401dee)   
 
