@@ -56,7 +56,14 @@ Strengths and Weaknesses: Strengths: My creative mind is a powerhouse, capable o
 
  
 
-Weaknesses: Sometimes, the well of inspiration runs dry, but I actively seek new ideas and techniques, never letting setbacks stifle my creativity.
+Weaknesses: Sometimes, the well of inspiration runs dry, but I actively seek new ideas and techniques, never letting setbacks stifle my creativity.   
+
+favorite Book's dedicated too my neighbour bill and his nephew Vlad the impaler    
+second favorite   
+The Forest House is a fantasy novel by American writers Marion Zimmer Bradley and Diana L. Paxson, though the latter is uncredited by the publisher. It is a prequel to Bradley's Arthurian novel The Mists of Avalon.    
+first favorite   
+Lady of Avalon is a 1997 historical fantasy novel by American writers Marion Zimmer Bradley and Diana L. Paxson. It is the sequel to The Forest House and the prequel to The Mists of Avalon.    
+
 
 
 ![OIG2](https://github.com/user-attachments/assets/1bcc5809-5815-4add-b73a-3db4979f9613)
