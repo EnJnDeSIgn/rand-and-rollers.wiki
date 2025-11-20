@@ -58,6 +58,8 @@ Strengths and Weaknesses: Strengths: My creative mind is a powerhouse, capable o
 
 Weaknesses: Sometimes, the well of inspiration runs dry, but I actively seek new ideas and techniques, never letting setbacks stifle my creativity.   
 
+a lot of my source code has been up long before any .exe's and there is tones of info up there as too what my code is about and who I am.... It's all randomness software, I'm just being an artist with it... and dadaism is a broad art movement with many ways and means but I stick too one from WWI where the German dude was disguised by the war on his side and cut up news paper articles and made random poems and its relevance of coming statistical analysis up too the present day and on-wards....    
+
 favorite Book's dedicated too my neighbour bill and his nephew Vlad the impaler    
    
 second favorite   
