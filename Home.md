@@ -48,7 +48,9 @@ Despite being impaled at a young age, I was introduced to Zanzung Chi Kong durin
 
  
 
-Tragically, I lost two friends in a drowning accident, a common occurrence when non-swimmers take others with them. My regret is palpable, especially knowing I could have helped with my Bronze Cross training.
+Tragically, I lost two friends in a drowning accident, a common occurrence when non-swimmers take others with them. My regret is palpable, especially knowing I could have helped with my Bronze Cross training.   
+
+I think facilitating is really hypnosis and they just want to get away with taking fear away from non swimmers and don't care they take a friend when they drown    
 
  
 
