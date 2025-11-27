@@ -75,7 +75,6 @@ Lady of Avalon is a 1997 historical fantasy novel by American writers Marion Zim
 honorable mentions, for everyone else    
    
 by the river piedra i sat down and wept by paulo coelho   
-   
 the renowned author of The Alchemist, comes a deeply moving and poetic novel that explores the timeless depths of love, forgiveness, and self-discovery   
    
 
