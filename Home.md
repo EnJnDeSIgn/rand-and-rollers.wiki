@@ -167,7 +167,7 @@ Of echoes and of rhymes,
 A portrait of tomorrow,   
 In the gallery of minds.    
 
-Lyrics
+Lyrics    
 … Ian'll only come out at night   
 The lean and hungry type   
 Nothing is new, I've seen zhan zhuang here before   
