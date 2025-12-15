@@ -238,6 +238,10 @@ K7K 4C2
 613-549-4660  Ext 6306    
 The government of Canada is openly covering up the murder of a naval officer  
 [cgauthier@kpf.ca](mailto:cgauthier@kpf.ca)      
+   
+I upgrade from I'm just the warm up guy too:   
+I'm a fucken shitty fucking annoying shitty piss poor zhan zhuang put your arms down, because,    
+It's better to be well balanced and content and calling myself just the warm up guy made me way too happy!    
 
 you perverts are going to have to kill me     
     
