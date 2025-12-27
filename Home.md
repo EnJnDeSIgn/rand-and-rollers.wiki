@@ -111,6 +111,7 @@ lets' glitch the system
     
 <img width="812" height="541" alt="b8904ef1-83ef-e38a-2038061" src="https://github.com/user-attachments/assets/897ed979-a6b4-4120-9662-f4a4ccca104f" />    
     
+   
 ![OIG2](https://github.com/user-attachments/assets/1bcc5809-5815-4add-b73a-3db4979f9613)    
 
 This is my likeness (((photo of me)all 4 of them!!!!)fractals') and can't be used with out my consent like any photo of you or me....         
