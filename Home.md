@@ -92,6 +92,25 @@ Every time you return, it’s as if you’ve stepped back into the room and swit
     
 If a god thing in your head (3rd eye) asks if you would like it to eat out your eyes so you will go blind or eat out your pineal gland causing a painful death. Put down some plastic, assume the position and don't make a mess when you die.....      
     
+Your first thought was   
+the future is shit   
+   
+but water is sacred   
+and water-less was the future   
+
+so you normalized what   
+you thought was not normal   
+   
+would you rather drink it   
+or take a piss and shit in it   
+   
+there was a glitch born every   
+minute and we were them   
+   
+lets' glitch the system   
+    
+<img width="812" height="541" alt="b8904ef1-83ef-e38a-2038061" src="https://github.com/user-attachments/assets/897ed979-a6b4-4120-9662-f4a4ccca104f" />    
+    
 ![OIG2](https://github.com/user-attachments/assets/1bcc5809-5815-4add-b73a-3db4979f9613)    
 
 This is my likeness (((photo of me)all 4 of them!!!!)fractals') and can't be used with out my consent like any photo of you or me....         
