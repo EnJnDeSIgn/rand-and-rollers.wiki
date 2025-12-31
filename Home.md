@@ -201,7 +201,9 @@ Time paints on a canvas,
 Of echoes and of rhymes,   
 A portrait of tomorrow,   
 In the gallery of minds.    
-
+    
+https://thebeaconsignal.substack.com?r=749b7h      
+    
 Lyrics    
 … Ian'll only come out at night   
 The lean and hungry type   
