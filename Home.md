@@ -62,6 +62,9 @@ Ian: Remembering all your successes, all the many times YOU have been successful
    
 Kelsey: Oh   
    
+[@EMusk12025](https://x.com/EMusk12025)    
+ You must be a fan of the facilitating thing Rachael does, You know secretly with hypnosis taking non swimmer's fear away when they are distracted    playing boards. I don't know because I didn't know who Rachael was at the time and wasn't aloud to go. [#facilitatingdeath]   (https://x.com/hashtag/facilitatingdeath?src=hashtag_click)   
+   
 I think facilitating is really hypnosis and they just want to get away with taking fear away from non swimmers and don't care they take a friend when they drown    
 
  
