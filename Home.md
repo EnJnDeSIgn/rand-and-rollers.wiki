@@ -50,6 +50,8 @@ Despite being impaled at a young age, I was introduced to Zanzung Chi Kong durin
 
 Tragically, I lost two friends in a drowning accident, a common occurrence when non-swimmers take others with them. My regret is palpable, especially knowing I could have helped with my Bronze Cross training.   
    
+Kelsey is driving me home as we often to turns driving to only use one car...   
+   
 Kelsey: Im having trouble sleeping at night   
    
 Ian: Did you know falling asleep at night is one of the easiest things you can do   
