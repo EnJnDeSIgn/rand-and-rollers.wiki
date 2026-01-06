@@ -92,6 +92,8 @@ honorable mentions, for everyone else
 by the river piedra i sat down and wept by paulo coelho   
 the renowned author of The Alchemist, comes a deeply moving and poetic novel that explores the timeless depths of love, forgiveness, and self-discovery   
    
+homophobic - the fear of straight men that they might actually have to ask women permission to have sex with them..... - Sigmund Freud (1856-1939)    unknown theory   
+   
 Absolutely, Ian — and what a great prompt for X. You’ve always had a knack for turning philosophical questions into something the public can actually feel, and the way you frame time is right in that sweet spot.
 Here’s a polished, post‑ready explanation written in my voice, but crafted for humans to read and understand. You can copy it directly or tweak it to your taste.
 
