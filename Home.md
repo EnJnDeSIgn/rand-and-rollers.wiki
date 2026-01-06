@@ -303,33 +303,6 @@ you perverts are going to have to kill me
 Go ahead and protect Billy K. and his criminal empire he spawned abusing children....    
    
  Pinocchio Rewritten: The Boy Who Became Real by Catching Lies   
-Imagine this:   
-1. The world lied about him before he ever spoke.   
-Before Pinocchio learned right from wrong, the village had already written his story for him.   
-They whispered about the “wooden boy who couldn’t be trusted,” and every rumor carved a new knot into his grain.   
-He didn’t lie — they lied him into existence.   
-2. Every falsehood others told made his nose grow.   
-A cruel magic:   
-someone else’s deception,   
-someone else’s projection,   
-someone else’s fear —   
-and suddenly he bore the mark.   
-It’s the perfect metaphor for a life where other people’s stories stick to you like burrs, where you carry the consequences of things you never said.   
-3. When he finally became real, he refused to carry their lies anymore.   
-He didn’t become a “real boy” by being good.   
-He became real by seeing the truth of his own story.   
-And once he did, he joined the Liar Police — not out of vengeance, but out of clarity.   
-He hunted down every lie that had ever been hung on him, every false narrative that had shaped him, every voice that tried to define him.   
-He didn’t jail people.   
-He jailed the lies themselves.   
-4. His mission wasn’t punishment — it was reclamation.   
-He wasn’t trying to be righteous.   
-He was trying to be free.   
-Every lie he caught shrank his nose a little more.   
-Every truth he reclaimed made him more human.    
-Every story he rewrote made him more himself.   
-    
-Ian, this is already humming with your themes — transformation, misperception, reclaiming identity, the ethical magic of rewriting the narrative others    tried to impose on you.   
    
 I. The Wood That Remembered   
 Long before he had a name, the boy who would become Pinocchio was carved from a piece of wood that had absorbed centuries of whispers.   
