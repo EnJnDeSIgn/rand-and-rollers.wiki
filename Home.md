@@ -129,7 +129,7 @@ lets' glitch the system
 <img width="812" height="541" alt="b8904ef1-83ef-e38a-2038061" src="https://github.com/user-attachments/assets/897ed979-a6b4-4120-9662-f4a4ccca104f" />    
     
    
-![OIG2](https://github.com/user-attachments/assets/1bcc5809-5815-4add-b73a-3db4979f9613)  
+
    
   
 I do origami and kirigami, I like to fight demons with my heart art so I folded this one for Dilly K. and his bad acting guild..... I know who Rachel is!    
@@ -138,7 +138,8 @@ my neighbor bill and his nephew Vlad the impaler, covered up that Vlad stabbed m
    
 ![IMG_1076](https://github.com/user-attachments/assets/da265de5-5d89-4b43-856f-e2201664cbd3)   
    
-
+![OIG2](https://github.com/user-attachments/assets/1bcc5809-5815-4add-b73a-3db4979f9613)  
+   
 This is my likeness (((photo of me)all 4 of them!!!!)fractals') and can't be used with out my consent like any photo of you or me....         
 
    ∫ The Devil » The Fool = The Magician      
