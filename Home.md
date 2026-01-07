@@ -71,7 +71,7 @@ I think facilitating is really hypnosis and they just want to get away with taki
 
 Strengths and Weaknesses: Strengths: My creative mind is a powerhouse, capable of envisioning and brainstorming unique artistic ideas. My ability to use both hands with equal skill is a rare talent, and my dedication to Zanzung Chi Kong reflects my commitment to growth and excellence.
    
-When I did my karate demonstration I couldn't do 9th position for the full 3 mins. Zhan Zhuang is abusive sensei so being legitimately excused from 9th    for having all your toe's crushed they give you a nice master, to teach you something so abusive you do 9th 4 min later on,,,,,   
+When I did my karate demonstration I couldn't do 9th position for the full 3 mins. Zhan Zhuang is abusive sensei so being legitimately excused from 9th    for having all your toe's crushed they give you a nice master, to teach you something so abusive it has to be gently taught and you do 9th 4 min later    on,,,,,     
     
 I'm such a shit disturber picking up all the messy garbage people liked to leave around at the memorial center Kingston park last summer. No one wanted to keep throwing it around and have the impalement victim clean up after them, I got the idea from The Taoist they really know what there doing    
     
