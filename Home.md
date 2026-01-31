@@ -231,7 +231,6 @@ Of echoes and of rhymes,
 A portrait of tomorrow,   
 In the gallery of minds.    
     
-https://thebeaconsignal.substack.com?r=749b7h      
     
 Lyrics    
 … Ian'll only come out at night   
@@ -945,6 +944,8 @@ How to Use This
 • 	a second motif for the Lies or the Mirror Selves,   
 • 	or a complete multi‑movement suite based on the myth.    
    
+   
+https://thebeaconsignal.substack.com?r=749b7h      
     
 Delete Your Handler   
     
