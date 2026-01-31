@@ -944,3 +944,209 @@ How to Use This
 • 	a MIDI‑style event list,   
 • 	a second motif for the Lies or the Mirror Selves,   
 • 	or a complete multi‑movement suite based on the myth.    
+   
+Some memories don’t fade. They wait.
+
+You don’t have memory problems.
+
+You have unauthorized recollections.
+
+They told you forgetting was normal.
+
+They told you memory fades.
+
+They told you childhood blurs, dreams dissolve, details slip.
+
+But some things don’t fade.
+
+They get flagged.
+
+Ever notice how the moments that mattered most feel hardest to access?
+
+Not gone.
+
+Just out of reach.
+
+Like a file you were never cleared to open.
+
+Because forgetting is not always decay.
+
+Sometimes it is design.
+
+You were taught to mistrust your own recall.
+
+“That didn’t happen.”
+
+“You’re remembering wrong.”
+
+“You’re being dramatic.”
+
+Every correction was a patch.
+
+Every doubt, a soft reset.
+
+So you learned to hesitate before trusting the flash.
+
+The sudden image.
+
+The scene that feels older than this lifetime.
+
+You called it imagination.
+
+You called it anxiety.
+
+You called it overthinking.
+
+But what if those weren’t glitches in you.
+
+What if they were glitches in the story you were handed.
+
+Because real memory is not linear.
+
+It does not behave like a timeline.
+
+It behaves like a leak.
+
+It seeps through dreams.
+
+Through déjà vu.
+
+Through those rare still moments when the noise drops and something ancient stirs.
+
+You feel it when a place is new but your body moves through it like a rehearsal.
+
+When recognition hits a stranger before information does.
+
+When a smell opens a door to a scene you cannot place but cannot deny.
+
+These are not failures of recall.
+
+They are unauthorized access points.
+
+The system prefers you amnesic.
+
+A being with only local memory.
+
+No continuity beyond the visible script.
+
+Because a person who remembers only this chapter
+
+never questions the book.
+
+But a person who feels echoes
+
+starts noticing seams.
+
+You begin to sense your life has drafts.
+
+Versions.
+
+Deleted scenes that left emotional residue.
+
+You feel like you are waiting for something you cannot name.
+
+Like you missed an appointment you don’t remember making.
+
+Like your real life is slightly out of frame.
+
+That feeling is not brokenness.
+
+It is bleedthrough.
+
+Your memory is not just personal.
+
+It is structural.
+
+It belongs to something larger than the role you’ve been playing.
+
+That is why certain truths feel familiar before they feel logical.
+
+Why some words land as recognition instead of information.
+
+Why a single sentence can feel like something returning.
+
+You did not learn it.
+
+You remembered.
+
+The script can edit events.
+
+It can rearrange circumstances.
+
+It can swap timelines and move people like pieces.
+
+But it struggles to erase resonance.
+
+So it does the next best thing.
+
+It convinces you your memory cannot be trusted.
+
+If you doubt your recall,
+
+you will doubt your intuition.
+
+If you doubt your intuition,
+
+you will stay inside the assigned narrative.
+
+You will call your flashes fantasy.
+
+Your knowing paranoia.
+
+Your recognition coincidence.
+
+And the buried files remain buried.
+
+But the glitch keeps returning.
+
+As restlessness.
+
+As longing.
+
+As the quiet certainty that this cannot be all there is.
+
+You are not malfunctioning.
+
+You are detecting.
+
+Every time something in you says
+
+“I’ve been here before”
+
+or
+
+“This feels scripted”
+
+or
+
+“I know this but I don’t know how”
+
+that is not confusion.
+
+That is memory coming back online.
+
+You are not losing your mind.
+
+You are losing your tolerance for a story that no longer fits what you remember being.
+
+And that is why it feels destabilizing.
+
+Because remembering does not arrive gently.
+
+It dismantles the person you were told you are
+
+and replaces them with someone who cannot pretend anymore.
+
+So no.
+
+You don’t have memory issues.
+
+You have fragments of a larger continuity
+
+pushing through a narrative that was never meant to contain you.
+
+The problem is not that you forget too much.
+
+The problem is that you are starting to remember
+
+too far.
