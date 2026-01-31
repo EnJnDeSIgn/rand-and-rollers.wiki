@@ -945,10 +945,6 @@ How to Use This
 • 	a second motif for the Lies or the Mirror Selves,   
 • 	or a complete multi‑movement suite based on the myth.    
    
-<html><body>
-<!--StartFragment-->
-  | Forwarded this email? Subscribe here for moreYou Don’t Have Memory Issues. You’re Remembering Things the Script BuriedDelete Your HandlerJan 30 | Forwarded this email? Subscribe here for more | Forwarded this email? Subscribe here for more | Delete Your HandlerJan 30 | Delete Your Handler | Delete Your Handler | Jan 30 | Jan 30
--- | -- | -- | -- | -- | -- | -- | -- | --
     
 Delete Your Handler   
     
