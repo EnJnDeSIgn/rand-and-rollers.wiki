@@ -1245,3 +1245,133 @@ The problem is not that you forget too much.
 The problem is that you are starting to remember
 
 too far.
+
+<html><body>
+<!--StartFragment--><div class="h7" role="listitem" aria-expanded="true" jsaction="RUzSf:.CLIENT" tabindex="-1"><div class="Bk"><div class="G3 G2"><div><div id="avWBGd-155"><div style="" id="avWBGd-156"><div class="adn ads" data-message-id="#msg-f:1862393500368807333" data-legacy-message-id="19d88d056d7aa5a5"><div class="aju"><div class="aCi"><span id="avWBGd-191"><img src="https://ssl.gstatic.com/ui/v1/icons/mail/profile_mask_2x.png" class="ajn ajo" style="background-color: #cccccc" jid="ODSP.Kingston@ontario.ca" data-hovercard-id="ODSP.Kingston@ontario.ca" data-name="Kingston ODSP" aria-hidden="true" id="avWBGd-192"></span></div></div><div class="gs"><div class="gE iv gt">
+Kingston ODSP <ODSP.Kingston@ontario.ca> | Kingston ODSP <ODSP.Kingston@ontario.ca> | 5:47 PM (5 hours ago) |   |  
+-- | -- | -- | -- | --
+Kingston ODSP <ODSP.Kingston@ontario.ca>
+to me | to me
+to me
+
+</div><div id=":101"><div id=":102"><div class="KKSLrd"></div><div class="qQVYZb"></div></div><div class="utdU2e" id="avWBGd-180"></div><div class="wl4W9b" jsaction="LNSvUb:.CLIENT;xSdBYb:.CLIENT;CDWmBe:.CLIENT;EtHLdc:.CLIENT;pQnh7:.CLIENT;pKHw7e:.CLIENT;Z03mxd:.CLIENT;NZLNxf:.CLIENT;bXglpe:.CLIENT;mzh2Bc:.CLIENT"></div></div><div class=""><div class="aHl" id="avWBGd-181"></div><div id=":15t" tabindex="-1"></div><div class="ii gt adO" jslog="20277; u014N:xr6bB; 1:WyIjdGhyZWFkLWY6MTg2MjM5MzUwMDM2ODgwNzMzMyJd; 4:WyIjbXNnLWE6cjQyOTIxNDk2Njg1NjE3NzM4MTkiLG51bGwsbnVsbCxudWxsLDIsMSxbMSwwLDBdLDkxNSw0NjI5LG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCwyLG51bGwsbnVsbCxbM10sbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsMCwwLG51bGwsbnVsbCxudWxsLG51bGwsWzAsMV1d" id=":16d"><div class="a3s aiL" id=":15j"><div id="avWBGd-184"><div dir="ltr"><div>After
+ 30 fucking years of not being aloud to do my job? Why wasn't the bakery
+ good enoff? Why was my coding not good enough when I said last year? 
+You should have got me a lawyer when you did this to me. You're paying 
+me restitution for the lifetime of abuse that was covered up you dumb 
+shits.....</div><div>list of lawsuit, though incomplete:</div><div>- Implement and cover up of implement by my family Doctor that too note is your bullshiter of my case that you did this too me</div><div>- toes crushed by an OPP officer in a semi maked car</div><div>- failler to take a 10 year old to the hospital by ambulance causing a lifetime of traumatic amnesia </div><div>-
+ not correctly treated for strep throat by the same corrupt family 
+Doctor causing a lifetime of spreading such disease to others</div><div>- multiple incidents of abuse by people in the know of the traumatic amnesia</div><div>- passing of a kidney stone at 20 years old</div><div>- insurance fraud by 2 cops, 3 doctors, 18 or so people and ODSP(you) + another missed ambulance and more amnesia</div><div>just because they failed to torture me to hear and see things does not give the head of psychosis to play criminal games.</div><div>- placing of custaty by ODSP of me in what is considered child abusers as they didn't take me to the hospital when I was 10</div><div>- denying my right to get my own doctor by Dr. Valent by way of covering his own shit by giving my to his buddy doctor</div><div>- giving me a longer than lifetime sentence without a trial or rhyme or reason for 30 years.</div><div>- letting a phone company sell me an illegal glass phone by means of apparent knowledge of said traumatic amnesia</div><div>- passing of 2 kidney stones and at home a bowal stone that was 24 hours of hell</div><div>- failure to remove a halfpipe that was magnetically pulled down my throat by the said same 20 or so abusers at the toucan bar</div><div>- pretending I'm crazy because you left me in the dark so long and still do</div><div>-
+ the pain and suffering and health issues of forced drugging on a 
+medication I never really need but looked good for child abusing 
+assholes</div><div>- being put on CBC radio and made to apologize to 
+abusers namely one that had me sexualy assulted by a dude because she 
+questioned me when I had 
+traumatic amnesia of her in particular asking if I wanted to go home 
+with her or I was gay 3 times before telling her I was gay the 4th time 
+simply because I didn't want her crabs. They always wanted me to sleep 
+with her probable so they could say I rapped her and I would probable 
+has said as I used too "I don't even know who she is"</div><div>- 
+failure to let me leave the country where I was impaled, being covered 
+up to this day and making it so that I will be dragged back here if I 
+even leave the province.</div><div>- letting credit card and phone 
+company pray on me by the police refusing to find my phone for over a 
+year then not letting me check my balance for the first time creating a 
+barryour that I don't have my phone, making the combo that you don't let
+ me work, I have nothing to do, and now I want it to look like I'm the 
+problem when you still haven't told my why you did this to me. Are you 
+after 30 years decided you need an excuse?</div><div>- putting up with 
+the murder of my 4th grade teacher, naval officer report and captain and
+ stress associated with police murdering people to cover up my being 
+abused as a child over and over by the same people.</div><div>- putting up with the drowning of my 2 drumming friends by a facilitator that as I said I had 
+traumatic amnesia of in particular</div><div>- the loss of friendship of my co worker Barb who also was beat up the 2ed time but seems to have been taken to the hospital</div><div>- insults by police officers as to my impalement and crushed toes and general disrespect</div><div>- gaslighting of ODSP as to regards to my living arrangements and treatment</div><div>- abusive treatment and delusion that somehow I'm lucky to live with my child abusing mom and dad by ODSP</div><div>- general slander of ODSP without trial to proof</div><div>- slander that I am a hard drug user starting when I was very young and continuing to this day</div><div>- prevention of seeing my daughter by my mother with full support of ODSP and not Amy the mother of said daughter</div><div>-
+ unwarranted treatment (assumptions)by ODSP in regards to my daughter 
+even though I was taken advantage of by Amy and was unaware of the 
+situation</div><div>- The disregard for my well being as I have to see 
+the old woman I had to give a black eye too as well as Bill walking his 
+dog every day that I had to piss in has face to get away from at 9 years
+ two adults that were playing with my little penis.</div><div>The list goes on and I will take a fortune from your govenment ass's and leave your shit hole you made of my peoples land</div><div>Yours</div><div>one of the genocide peole you pretend arn't still here</div></div></div></div></div></div></div></div></div></div></div></div></div></div><!--EndFragment-->
+</body>
+</html>Kingston ODSP <ODSP.Kingston@ontario.ca>
+	
+Attachments5:47 PM (5 hours ago)
+	
+	
+to me
+It looks like this message is in French
+
+Your goals. Your journey
+
+Discover in-demand careers and how to land your dream job with Ontario’s new tool, My Career Journey.
+
+What is My Career Journey?
+
+An online tool that provides trusted education and labour market information to help people confidently navigate career pathways in Ontario.
+
+Who is My Career Journey for?
+
+    Current and future postsecondary students
+    Workers looking to upskill or change careers
+    Job seekers, newcomers and people who want to explore pathways to in-demand jobs in Ontario
+
+Visit [ontario.ca/mycareerjourney](https://trk.mmail.lst.fin.gov.on.ca/trk/click?ref=zr9uf3m5h_6-10166_0_0x32b38bx02187)
+
+Vos objectifs. Votre parcours.
+
+Découvrez les carrières en demande et comment décrocher l’emploi de vos rêves grâce à Mon parcours de carrière, le nouvel outil en ligne de l’Ontario.
+
+En quoi consiste le portail Mon parcours de carrière?
+
+Le portail Mon parcours de carrière est un outil en ligne qui fournit de l’information fiable sur l’éducation et le marché du travail pour aider les gens à s’orienter en toute confiance dans leur parcours professionnel en Ontario.
+
+À qui s’adresse le portail Mon parcours de carrière?
+
+    Les étudiants postsecondaires actuels et futurs
+    Les travailleurs qui cherchent à se perfectionner ou à changer de carrière
+    Les chercheurs d’emploi, les nouveaux arrivants et les personnes qui veulent explorer les voies d’accès aux emplois en demande en Ontario
+
+Visiter [ontario.ca/monparcoursdecarriere](https://trk.mmail.lst.fin.gov.on.ca/trk/click?ref=zr9uf3m5h_6-10166_0_0x32b38cx02187)
+
+ 2 Attachments
+  •  Scanned by Gmail
+ian norris <ian.enjn@gmail.com>
+	
+9:49 PM (1 hour ago)
+	
+	
+to Kingston
+After 30 fucking years of not being aloud to do my job? Why wasn't the bakery good enoff? Why was my coding not good enough when I said last year? You should have got me a lawyer when you did this to me. You're paying me restitution for the lifetime of abuse that was covered up you dumb shits.....
+list of lawsuit, though incomplete:
+- Implement and cover up of implement by my family Doctor that too note is your bullshiter of my case that you did this too me
+- toes crushed by an OPP officer in a semi maked car
+- failler to take a 10 year old to the hospital by ambulance causing a lifetime of traumatic amnesia 
+- not correctly treated for strep throat by the same corrupt family Doctor causing a lifetime of spreading such disease to others
+- multiple incidents of abuse by people in the know of the traumatic amnesia
+- passing of a kidney stone at 20 years old
+- insurance fraud by 2 cops, 3 doctors, 18 or so people and ODSP(you) + another missed ambulance and more amnesia
+just because they failed to torture me to hear and see things does not give the head of psychosis to play criminal games.
+- placing of custaty by ODSP of me in what is considered child abusers as they didn't take me to the hospital when I was 10
+- denying my right to get my own doctor by Dr. Valent by way of covering his own shit by giving my to his buddy doctor
+- giving me a longer than lifetime sentence without a trial or rhyme or reason for 30 years.
+- letting a phone company sell me an illegal glass phone by means of apparent knowledge of said traumatic amnesia
+- passing of 2 kidney stones and at home a bowal stone that was 24 hours of hell
+- failure to remove a halfpipe that was magnetically pulled down my throat by the said same 20 or so abusers at the toucan bar
+- pretending I'm crazy because you left me in the dark so long and still do
+- the pain and suffering and health issues of forced drugging on a medication I never really need but looked good for child abusing assholes
+- being put on CBC radio and made to apologize to abusers namely one that had me sexualy assulted by a dude because she questioned me when I had  traumatic amnesia of her in particular asking if I wanted to go home with her or I was gay 3 times before telling her I was gay the 4th time simply because I didn't want her crabs. They always wanted me to sleep with her probable so they could say I rapped her and I would probable has said as I used too "I don't even know who she is"
+- failure to let me leave the country where I was impaled, being covered up to this day and making it so that I will be dragged back here if I even leave the province.
+- letting credit card and phone company pray on me by the police refusing to find my phone for over a year then not letting me check my balance for the first time creating a barryour that I don't have my phone, making the combo that you don't let me work, I have nothing to do, and now I want it to look like I'm the problem when you still haven't told my why you did this to me. Are you after 30 years decided you need an excuse?
+- putting up with the murder of my 4th grade teacher, naval officer report and captain and stress associated with police murdering people to cover up my being abused as a child over and over by the same people.
+- putting up with the drowning of my 2 drumming friends by a facilitator that as I said I had  traumatic amnesia of in particular
+- the loss of friendship of my co worker Barb who also was beat up the 2ed time but seems to have been taken to the hospital
+- insults by police officers as to my impalement and crushed toes and general disrespect
+- gaslighting of ODSP as to regards to my living arrangements and treatment
+- abusive treatment and delusion that somehow I'm lucky to live with my child abusing mom and dad by ODSP
+- general slander of ODSP without trial to proof
+- slander that I am a hard drug user starting when I was very young and continuing to this day
+- prevention of seeing my daughter by my mother with full support of ODSP and not Amy the mother of said daughter
+- unwarranted treatment (assumptions)by ODSP in regards to my daughter even though I was taken advantage of by Amy and was unaware of the situation
+- The disregard for my well being as I have to see the old woman I had to give a black eye too as well as Bill walking his dog every day that I had to piss in has face to get away from at 9 years two adults that were playing with my little penis.
+The list goes on and I will take a fortune from your govenment ass's and leave your shit hole you made of my peoples land
+Yours
+one of the genocide peole you pretend arn't still here
