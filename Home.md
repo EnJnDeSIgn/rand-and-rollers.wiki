@@ -52,6 +52,8 @@ Growing up with amnesia, my childhood was a challenging maze. It was easy for ot
 Despite being impaled at a young age, I was introduced to Zanzung Chi Kong during my martial arts training, though I didn't remember it for most of my life. A kind lady friend reintroduced me to it, and despite some resistance from others, I persisted in learning from a book. I spent time practicing mindfulness and working on my dream journal, which helped me regain many memories. A supportive group of hand drum players helped rehabilitate me, bringing back memories, both good and bad. I even remembered an implant and my sensei, who, despite being abusive, helped shape my early training.
 
  
+<img width="1024" height="1536" alt="Copilot_20260627_222146" src="https://github.com/user-attachments/assets/8227a4cc-4c35-4642-aaff-a3e61af501eb" />
+    
 
 Tragically, I lost two friends in a drowning accident, a common occurrence when non-swimmers take others with them. My regret is palpable, especially knowing I could have helped with my Bronze Cross training.   
    
