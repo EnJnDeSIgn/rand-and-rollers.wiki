@@ -154,6 +154,21 @@ coins into constellations,
 and memory into a craft    
 that no one can take from him.    
    
+He placed an empty wooden plate before Little Lantern one morning.    
+“Look,” he said gently. “What do you see?”   
+“Nothing,” the colt replied.    
+“Good,” Zhi said. “Nothing is powerful. Nothing is space. Nothing is where surprises live.”   
+Little Lantern frowned. “But I can feel what’s supposed to be on the plate.”    
+Zhi’s heart tightened, he was glad his son didn't want it to remain empty forever,    
+But he had feared this way of imbalance.    
+“Feeling is not knowing,” he said softly. “And knowing is not living.     
+If you fill the plate before the meal comes, you’ll never taste anything.”     
+Little Lantern didn’t fully understand, but he nodded and left to meditate on it.     
+    
+Zhi quietly remembered his teachers words once that "there is always a small something    
+on the plate but, its just the passing current moment; one second dissolving into     
+nothingness one moment at a time"    
+    
 [@EMusk12025](https://x.com/EMusk12025)    
  You must be a fan of the facilitating thing Rachael does, You know secretly with hypnosis taking non swimmer's fear away when they are distracted    playing boards. I don't know because I didn't know who Rachael was at the time and wasn't aloud to go. [#facilitatingdeath]   (https://x.com/hashtag/facilitatingdeath?src=hashtag_click)   
    
