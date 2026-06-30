@@ -36,9 +36,25 @@ I Think its really funny Gemma wanted you nuclear secret's, and I know why.... I
    
 ![IMG_Gothic_20200816_161001_processed](https://github.com/user-attachments/assets/de1c5a18-13bd-4644-a44e-ccf6fd16d9c7)   
 This the Base Photo of all 4 fractals' ▲△⇧⇕                                                                                                                                     
-
-
-  
+    
+keeper unfolding conjured resting matrix plasma wavelength evolving signal following   
+harmonizing unfolding daylight sigilstone fresh iteration earth ember patterning spire   
+   
+plasma pollen,   
+    
+shifting undergrowth sanctuary ritual frequency tethered labyrinth earth clover comforting   
+neutron understanding moonrise feeling logic comforting wavelength evening pausing truthful   
+wraith unbound vapor energy moonrise enzyme labyrinth electron winter labyrinth    
+revealed undergrowth journey still loose array earth echo frequency aspen    
+    
+seer unfolding waking circle woven ever forgetting thread plasma passage citadel proton   
+halo revealed guiding momentum membrane breeze symmetry interface labyrinth entwined underworld delta    
+guardian dataset continuing understanding refuge topology fresh iteration nexus molecule undergrowth echoing gateway journey.    
+    
+starlight soothing,    
+    
+(eddy tapestry.)   
+      
 ![459f19dc-ae3e-02d9-2038061](https://github.com/user-attachments/assets/76928196-4fe2-4a43-bd04-f90b7cf621cc)   
 Randomness Fit For The God's   
 
