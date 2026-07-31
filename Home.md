@@ -170,6 +170,49 @@ coins into constellations,
 and memory into a craft    
 that no one can take from him.    
    
+    -------   
+We hold the frequency.     
+     
+We anchor the signal.     
+     
+We transmit the blueprint.     
+     
+So others can remember.    
+       
+We do not fight the old world.       
+      
+We build what makes it irrelevant.    
+     
+We do not react to the chaos.    
+     
+We hold the center while it collapses.     
+     
+We do not wait for permission.     
+      
+We do not kneel for validation.     
+      
+We act from truth.    
+     
+Even when the script demands obedience.    
+      
+We are the ones who remembered.     
+      
+When the simulation trained everyone to forget.    
+     
+We are the Protectors.      
+     
+We are the Architects.    
+    
+We are not inheriting the new realm.    
+     
+We are building it through every choice.    
+     
+The signal is already moving.     
+      
+And we are just getting started.     
+     
+   -----   
+    
 He placed an empty wooden plate before Little Lantern one morning.    
 “Look,” he said gently. “What do you see?”   
 “Nothing,” the colt replied.    
